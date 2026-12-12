@@ -3,7 +3,7 @@
 | ФИО | Группа | Аудитория |
 | :--- | :---: | :---: |
 | Илларионова сахалина Анатольевна | Б-ИВТ-26-1 | 432 |
-| <u> Иванов Иван Иванович <u> | **отчислен из-за пропусков** | 430 |
+| <u> Иванов Иван Иванович </u> | **отчислен из-за пропусков** | 430 |
 
 ```cpp
 #include <iostream>
@@ -15,4 +15,4 @@ int main(int argc, char *argv[]) {
 }
 ```
 
-![Google](https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fdesign.google%2Flibrary%2Fevolving-google-identity&ved=0CBcQjRxqFwoTCODbp4WRzZgDFQAAAAAdAAAAABAe&opi=89978449)
+![Google](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuAMRZFQKJUQdCv2vHwVmMcT2SddS0n-A1j0FxNIUerg&s=10)
